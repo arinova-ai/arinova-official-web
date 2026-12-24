@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { dictionaries, localeLabels, locales, type Locale } from '@/lib/i18n';
+import { APP_URL } from '@/config/app-url';
 import { useState } from 'react';
 import { ChevronDown, Globe } from 'lucide-react';
 import { ArinovaLogo } from './logo';
@@ -21,13 +22,14 @@ export function Header({ lang }: { lang: Locale }) {
 
   return (
     <header className="sticky top-0 z-50 border-b bg-fd-background/80 backdrop-blur-lg">
-      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between px-4">
-        <Link href={`/${lang}`} className="flex items-center gap-2 font-bold text-lg">
+      <div className="mx-auto flex h-14 max-w-7xl items-center justify-between gap-3 px-4">
+        <Link href={`/${lang}`} aria-label="Arinova" className="flex shrink-0 items-center gap-2 font-bold text-lg">
           <ArinovaLogo size={28} />
-          Arinova
+          {/* The button beside it says the name where there is no room for both. */}
+          <span className="hidden sm:inline">Arinova</span>
         </Link>
 
-        <nav className="flex items-center gap-6">
+        <nav className="flex items-center gap-3 whitespace-nowrap sm:gap-6">
           <Link
             href={`/${lang}/docs/agent-sdk`}
             className="text-sm text-fd-muted-foreground hover:text-fd-foreground transition-colors"
@@ -67,6 +69,13 @@ export function Header({ lang }: { lang: Locale }) {
               </>
             )}
           </div>
+
+          <a
+            href={APP_URL}
+            className="rounded-full bg-indigo-600 px-3 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-indigo-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 dark:focus-visible:outline-indigo-300 sm:px-4"
+          >
+            {dict.openApp}
+          </a>
         </nav>
       </div>
     </header>

@@ -15,7 +15,7 @@ export const localeLabels: Record<Locale, string> = {
 };
 
 type Dictionary = {
-  nav: { docs: string; getStarted: string };
+  nav: { docs: string; getStarted: string; openApp: string };
   hero: {
     title: string;
     subtitle: string;
@@ -57,7 +57,7 @@ type Dictionary = {
 
 export const dictionaries: Record<Locale, Dictionary> = {
   en: {
-    nav: { docs: 'Docs', getStarted: 'Get Started' },
+    nav: { docs: 'Docs', getStarted: 'Get Started', openApp: 'Open Arinova' },
     hero: {
       title: 'Talk with AI Agents,\nNaturally.',
       subtitle:
@@ -177,7 +177,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
   },
   'zh-CN': {
-    nav: { docs: '文档', getStarted: '开始使用' },
+    nav: { docs: '文档', getStarted: '开始使用', openApp: '打开 Arinova' },
     hero: {
       title: '与 AI Agent 对话，\n自然而然。',
       subtitle:
@@ -295,7 +295,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     },
   },
   'zh-TW': {
-    nav: { docs: '文件', getStarted: '開始使用' },
+    nav: { docs: '文件', getStarted: '開始使用', openApp: '開啟 Arinova' },
     hero: {
       title: '與 AI Agent 對話，\n自然而然。',
       subtitle:
