@@ -1,3 +1,5 @@
+import company from '@/config/company-details.json';
+
 export const locales = ['en', 'zh-CN', 'zh-TW'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'en';
@@ -157,7 +159,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           heading: '11. Contact Us',
           content:
-            'If you have any questions about these Terms of Service, please contact us at support@arinova.ai.',
+            `If you have any questions about these Terms of Service, please contact us at ${company.contactEmail}.`,
         },
       ],
     },
@@ -166,7 +168,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       subtitle:
         'Need help? We\'re here for you. Reach out to us through any of the channels below.',
       emailLabel: 'Email',
-      email: 'support@arinova.ai',
+      email: company.contactEmail,
       phoneLabel: 'Phone',
       phone: '+60 17-849 3567',
       addressLabel: 'Address',
@@ -277,7 +279,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           heading: '11. 联系我们',
           content:
-            '如果您对本服务条款有任何疑问，请通过 support@arinova.ai 联系我们。',
+            `如果您对本服务条款有任何疑问，请通过 ${company.contactEmail} 联系我们。`,
         },
       ],
     },
@@ -285,7 +287,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       title: '支持',
       subtitle: '需要帮助？我们随时为您服务。请通过以下任何渠道联系我们。',
       emailLabel: '电子邮件',
-      email: 'support@arinova.ai',
+      email: company.contactEmail,
       phoneLabel: '电话',
       phone: '+60 17-849 3567',
       addressLabel: '地址',
@@ -396,7 +398,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
         {
           heading: '11. 聯繫我們',
           content:
-            '如果您對本服務條款有任何疑問，請透過 support@arinova.ai 聯繫我們。',
+            `如果您對本服務條款有任何疑問，請透過 ${company.contactEmail} 聯繫我們。`,
         },
       ],
     },
@@ -404,7 +406,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       title: '支援',
       subtitle: '需要幫助？我們隨時為您服務。請透過以下任何管道聯繫我們。',
       emailLabel: '電子郵件',
-      email: 'support@arinova.ai',
+      email: company.contactEmail,
       phoneLabel: '電話',
       phone: '+60 17-849 3567',
       addressLabel: '地址',

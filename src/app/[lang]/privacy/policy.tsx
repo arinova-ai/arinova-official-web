@@ -1,3 +1,5 @@
+import company from '@/config/company-details.json';
+
 export const privacyPolicy = {
   title: 'Arinova — Privacy Policy',
   effectiveDate: 'Effective Date: March 31, 2026',
@@ -78,11 +80,11 @@ export const privacyPolicy = {
           <li><strong>Restriction:</strong> Request restriction of processing of your personal information.</li>
           <li><strong>Withdrawal of Consent:</strong> Where processing is based on consent, withdraw your consent at any time, without affecting the lawfulness of processing based on consent before its withdrawal.</li>
         </ul>
-        <p>To exercise any of these rights, please contact us at <a href="mailto:privacy@arinova.ai">privacy@arinova.ai</a>. We will respond to your request within the timeframe required by applicable law.</p>
+        <p>To exercise any of these rights, please contact us at <a href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a>. We will respond to your request within the timeframe required by applicable law.</p>
       </section>
       <section>
         <h2>8. Children's Privacy</h2>
-        <p>The Service is not directed to children under the age of 16. We do not knowingly collect personal information from children under 16. If we become aware that we have collected personal information from a child under 16, we will take steps to delete such information promptly. If you believe that a child under 16 has provided us with personal information, please contact us at <a href="mailto:privacy@arinova.ai">privacy@arinova.ai</a>.</p>
+        <p>The Service is not directed to children under the age of 16. We do not knowingly collect personal information from children under 16. If we become aware that we have collected personal information from a child under 16, we will take steps to delete such information promptly. If you believe that a child under 16 has provided us with personal information, please contact us at <a href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a>.</p>
       </section>
       <section>
         <h2>9. International Data Transfers</h2>
@@ -108,8 +110,7 @@ export const privacyPolicy = {
       <section>
         <h2>13. Contact Us</h2>
         <p>If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us at:</p>
-        <p><strong>Privacy Inquiries:</strong> <a href="mailto:privacy@arinova.ai">privacy@arinova.ai</a></p>
-        <p><strong>General Legal:</strong> <a href="mailto:legal@arinova.ai">legal@arinova.ai</a></p>
+        <p><strong>Email:</strong> <a href={`mailto:${company.contactEmail}`}>{company.contactEmail}</a></p>
       </section>
       <hr />
       <p>Arinova. All rights reserved.</p>
