@@ -16,7 +16,7 @@ export default async function HomePage({
 
   return (
     <main>
-      <Hero dict={dict.hero} lang={lang as Locale} />
+      <Hero dict={dict.hero} openApp={dict.nav.openApp} lang={lang as Locale} />
       <Features dict={dict.features} />
       <CTA dict={dict.cta} lang={lang as Locale} />
     </main>
