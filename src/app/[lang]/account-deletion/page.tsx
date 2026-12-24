@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import company from '@/config/company-details.json';
 import accountDeletionCopy from '@/lib/account-deletion.json';
 import { isValidLocale } from '@/lib/i18n';
 
 const englishPageUrl = 'https://www.arinova.ai/en/account-deletion';
 const { en: copy } = accountDeletionCopy;
 const settingsUrl = 'https://chat.arinova.ai/settings?section=security';
-const privacyEmail = 'privacy@arinova.ai';
 
 type AccountDeletionProps = {
   params: Promise<{ lang: string }>;
@@ -56,7 +56,7 @@ export default async function AccountDeletionPage({ params }: AccountDeletionPro
           <h2 className="text-lg font-semibold">{copy.contactTitle}</h2>
           <p className="mt-2 leading-7 text-fd-muted-foreground">
             {copy.contactBefore}
-            <a href={`mailto:${privacyEmail}`} className="text-fd-foreground underline">{privacyEmail}</a>
+            <a href={`mailto:${company.contactEmail}`} className="text-fd-foreground underline">{company.contactEmail}</a>
             {copy.contactAfter}
           </p>
         </section>
